@@ -6,7 +6,6 @@
         @if($icon)
             {!! $icon !!}
         @else
-            <!-- Default Info Icon if none provided -->
             <svg class="size-[1em] mr-1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
                 <g fill="currentColor" stroke-linejoin="miter" stroke-linecap="butt">
                     <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-linecap="square"
